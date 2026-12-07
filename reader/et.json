@@ -198,7 +198,15 @@
                         "utterance": "Iga lause järel"
                     },
                     "bibliography": {
-                        "after": "Lause järel"
+                        "after": "Lause järel",
+                        "inline": "Peale viitamist",
+                        "never": "Mitte kunagi",
+                        "title": "Bibliograafilised viited"
+                    },
+                    "glossary": {
+                        "after": "Lause järel",
+                        "inline": "Peale viitamist",
+                        "never": "Mitte kunagi"
                     },
                     "pitch": "Helikõrgus",
                     "title": "Ettelugemise seadistused",
