@@ -203,7 +203,7 @@
         "title": "Catalogs",
         "types": {
             "academic": "Academic library",
-            "open": "Open access catalog",
+            "open": "Open catalog",
             "public": "Public library",
             "school": "School library",
             "specialized": "Specialized library"
