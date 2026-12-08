@@ -187,6 +187,9 @@
                     "descriptive": "Playback rate",
                     "value": "{{ rate }}×"
                 },
+                "playbackRateAt": {
+                    "descriptive": "Playback rate {{ rate }}"
+                },
                 "readAloud": {
                     "abbreviations": {
                         "after": "With their expansion",
@@ -308,6 +311,9 @@
                         "endOfNextChapter": "End of next chapter",
                         "endOfResource": "End of resource"
                     }
+                },
+                "sleepTimerAt": {
+                    "descriptive": "Sleep timer {{ time }}"
                 }
             },
             "trackN": "Track {{ index }}"
