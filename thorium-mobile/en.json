@@ -175,15 +175,18 @@
                 "actions": {
                     "find": {
                         "compact": "Find libraries near me"
+                    },
+                    "useLocation": {
+                        "compact": "Use my location"
                     }
                 },
                 "emptyState": {
                     "description": "No catalogs in the registry cover your area yet.",
                     "title": "No libraries found near you"
                 },
-                "permission": {
-                    "description": "Allow Thorium to use your approximate location in Settings to find libraries near you.",
-                    "title": "Location access is off"
+                "estimated": {
+                    "message": "These libraries are near your estimated location. Allow Thorium to use your location for more relevant results.",
+                    "title": "Estimated location"
                 },
                 "title": "Libraries near me"
             },
