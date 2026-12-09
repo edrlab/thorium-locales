@@ -357,6 +357,9 @@
             "downloads": "Downloads"
         }
     },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Thorium sends your approximate location to the Thorium catalog registry to find libraries near you."
+    },
     "intents": {
         "openBook": {
             "title": "Open Book"
