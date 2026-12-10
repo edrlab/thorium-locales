@@ -17,6 +17,10 @@
             "zip": "ZIP Archive"
         },
         "kind": {
+            "article": "Article",
+            "articleCount_one": "{{ count }} article",
+            "articleCount_other": "{{ count }} articles",
+            "articleMultiple": "Articles",
             "audiobook": "Audiobook",
             "audiobookCount_one": "{{ count }} audiobook",
             "audiobookCount_other": "{{ count }} audiobooks",
@@ -32,7 +36,19 @@
             "document": "Document",
             "documentCount_one": "{{ count }} document",
             "documentCount_other": "{{ count }} documents",
-            "documentMultiple": "Documents"
+            "documentMultiple": "Documents",
+            "journal": "Journal",
+            "journalCount_one": "{{ count }} journal",
+            "journalCount_other": "{{ count }} journals",
+            "journalMultiple": "Journals",
+            "magazine": "Magazine",
+            "magazineCount_one": "{{ count }} magazine",
+            "magazineCount_other": "{{ count }} magazines",
+            "magazineMultiple": "Magazines",
+            "newspaper": "Newspaper",
+            "newspaperCount_one": "{{ count }} newspaper",
+            "newspaperCount_other": "{{ count }} newspapers",
+            "newspaperMultiple": "Newspapers"
         },
         "metadata": {
             "accessibility": {

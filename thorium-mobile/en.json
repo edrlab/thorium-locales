@@ -85,6 +85,12 @@
                 "compact": "Add",
                 "descriptive": "Add catalog"
             },
+            "addManually": {
+                "compact": "Add manually"
+            },
+            "added": {
+                "compact": "Added"
+            },
             "browse": {
                 "compact": "Browse",
                 "descriptive": "Browse catalog"
@@ -134,6 +140,63 @@
             "description": "Add catalogs to browse and download publications.",
             "title": "No catalogs yet"
         },
+        "info": {
+            "fields": {
+                "city": "City",
+                "country": "Country",
+                "format": "Format",
+                "formatMultiple": "Formats",
+                "language": "Language",
+                "languageMultiple": "Languages",
+                "type": "Type",
+                "typeMultiple": "Types"
+            },
+            "more_one": "+{{ count }} more",
+            "more_other": "+{{ count }} more",
+            "sections": {
+                "actions": "Actions",
+                "information": "Information",
+                "links": "Links"
+            }
+        },
+        "links": {
+            "help": {
+                "compact": "Help"
+            },
+            "registration": {
+                "compact": "Registration"
+            },
+            "website": {
+                "compact": "Website"
+            }
+        },
+        "registry": {
+            "nearby": {
+                "actions": {
+                    "find": {
+                        "compact": "Find libraries near me"
+                    },
+                    "useLocation": {
+                        "compact": "Use my location"
+                    }
+                },
+                "emptyState": {
+                    "description": "No catalogs in the registry cover your area yet.",
+                    "title": "No libraries found near you"
+                },
+                "estimated": {
+                    "message": "These libraries are near your estimated location. Allow Thorium to use your location for more relevant results.",
+                    "title": "Estimated location"
+                },
+                "title": "Libraries near me"
+            },
+            "recommended": {
+                "title": "Recommended"
+            },
+            "search": {
+                "placeholder": "Search catalogs"
+            }
+        },
         "tips": {
             "add": {
                 "message": "Add any website as a catalog to easily browse and download ebooks, audiobooks, comics and manga.",
@@ -141,6 +204,13 @@
             }
         },
         "title": "Catalogs",
+        "types": {
+            "academic": "Academic library",
+            "open": "Open catalog",
+            "public": "Public library",
+            "school": "School library",
+            "specialized": "Specialized library"
+        },
         "user": {
             "bookshelf": {
                 "compact": "Bookshelf"
@@ -289,6 +359,9 @@
             "batch": "Imports",
             "downloads": "Downloads"
         }
+    },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Thorium sends your approximate location to the Thorium catalog registry to find libraries near you."
     },
     "intents": {
         "openBook": {
