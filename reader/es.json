@@ -23,6 +23,11 @@
             "showAll": "Mostrar todo",
             "sortBy": "Ordenar por",
             "toggle": "Alternar"
+        },
+        "colors": {
+            "blue": "Azul",
+            "gray": "Gris",
+            "green": "Verde"
         }
     },
     "reader": {
