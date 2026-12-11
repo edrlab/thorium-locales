@@ -86,6 +86,12 @@
                 "compact": "Lisää",
                 "descriptive": "Lisää luettelo"
             },
+            "addManually": {
+                "compact": "Lisää manuaalisesti"
+            },
+            "added": {
+                "compact": "Lisätty"
+            },
             "browse": {
                 "compact": "Selaa",
                 "descriptive": "Selaa luetteloa"
@@ -135,6 +141,63 @@
             "description": "Lisää luetteloita, jotta voit selata ja ladata julkaisuja.",
             "title": "Ei vielä luetteloita"
         },
+        "info": {
+            "fields": {
+                "city": "Kaupunki",
+                "country": "Maa",
+                "format": "Formaatti",
+                "formatMultiple": "Formaatit",
+                "language": "Kieli",
+                "languageMultiple": "Kielet",
+                "type": "Tyyppi",
+                "typeMultiple": "Tyypit"
+            },
+            "more_one": "+{{ count }} lisää",
+            "more_other": "+{{ count }} lisää",
+            "sections": {
+                "actions": "Toiminnot",
+                "information": "Tiedot",
+                "links": "Linkit"
+            }
+        },
+        "links": {
+            "help": {
+                "compact": "Tuki"
+            },
+            "registration": {
+                "compact": "Rekisteröityminen"
+            },
+            "website": {
+                "compact": "Verkkosivu"
+            }
+        },
+        "registry": {
+            "nearby": {
+                "actions": {
+                    "find": {
+                        "compact": "Etsi lähellä olevia kirjastoja"
+                    },
+                    "useLocation": {
+                        "compact": "Käytä sijaintiani"
+                    }
+                },
+                "emptyState": {
+                    "description": "Rekisteristä ei löydy luetteloja alueellasi.",
+                    "title": "Ei kirjastoja lähelläsi"
+                },
+                "estimated": {
+                    "message": "Nämä kirjastot sijaitsevat lähellä arvioitua sijaintiasi. Jos haluat tarkempia osumia, salli Thoriumille sijaintitietojen käyttö.",
+                    "title": "Arvioitu sijainti"
+                },
+                "title": "Kirjastot lähelläni"
+            },
+            "recommended": {
+                "title": "Suositeltu"
+            },
+            "search": {
+                "placeholder": "Etsi luetteloita"
+            }
+        },
         "tips": {
             "add": {
                 "message": "Lisää mikä tahansa verkkosivusto luetteloksi, niin voit helposti selata ja ladata e-kirjoja, äänikirjoja, sarjakuvia ja mangaa.",
@@ -142,6 +205,13 @@
             }
         },
         "title": "Luettelot",
+        "types": {
+            "academic": "Tieteellinen kirjasto",
+            "open": "Avoin luettelo",
+            "public": "Yleinen kirjasto",
+            "school": "Koulukirjasto",
+            "specialized": "Erikoiskirjasto"
+        },
         "user": {
             "bookshelf": {
                 "compact": "Kirjahylly"
@@ -290,6 +360,9 @@
             "batch": "Lisätyt",
             "downloads": "Lataukset"
         }
+    },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Arvioitu sijaintisi lähetetään Thoriumin luettelohallintaan, jotta se voi hakea lähellä olevia kirjastoja."
     },
     "intents": {
         "openBook": {
