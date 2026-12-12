@@ -17,6 +17,11 @@
             "zip": "ZIP archyvas"
         },
         "kind": {
+            "article": "Straipsnis",
+            "articleCount_few": "{{ count }} straipsniai",
+            "articleCount_one": "{{ count }} straipsnis",
+            "articleCount_other": "{{ count }} straipsnių",
+            "articleMultiple": "Straipsniai",
             "audiobook": "Garsinė knyga",
             "audiobookCount_few": "{{ count }} garsinės knygos",
             "audiobookCount_one": "{{ count }} garsinė knyga",
@@ -36,7 +41,22 @@
             "documentCount_few": "{{ count }} dokumentai",
             "documentCount_one": "{{ count }} dokumentas",
             "documentCount_other": "{{ count }} dokumentų",
-            "documentMultiple": "Dokumentai"
+            "documentMultiple": "Dokumentai",
+            "journal": "Periodinis leidinys",
+            "journalCount_few": "{{ count }} periodiniai leidiniai",
+            "journalCount_one": "{{ count }} periodinis leidinys",
+            "journalCount_other": "{{ count }} periodinių leidinių",
+            "journalMultiple": "Periodiniai leidiniai",
+            "magazine": "Žurnalas",
+            "magazineCount_few": "{{ count }} žurnalai",
+            "magazineCount_one": "{{ count }} žurnalas",
+            "magazineCount_other": "{{ count }} žurnalų",
+            "magazineMultiple": "Žurnalai",
+            "newspaper": "Laikraštis",
+            "newspaperCount_few": "{{ count }} laikraščiai",
+            "newspaperCount_one": "{{ count }} laikraštis",
+            "newspaperCount_other": "{{ count }} laikraščių",
+            "newspaperMultiple": "Laikraščiai"
         },
         "metadata": {
             "accessibility": {
