@@ -86,6 +86,12 @@
                 "compact": "Lisa",
                 "descriptive": "Lisakataloog"
             },
+            "addManually": {
+                "compact": "Lisa käsitsi"
+            },
+            "added": {
+                "compact": "Lisatud"
+            },
             "browse": {
                 "compact": "Sirvi",
                 "descriptive": "Sirvi kataloogi"
@@ -135,6 +141,63 @@
             "description": "Lisa katalooge e-raamatute sirvimiseks ja allalaadimiseks.",
             "title": "Ühtegi kataloogi veel pole"
         },
+        "info": {
+            "fields": {
+                "city": "Linn",
+                "country": "Riik",
+                "format": "Vorming",
+                "formatMultiple": "Vormingud",
+                "language": "Keel",
+                "languageMultiple": "Keeled",
+                "type": "Tüüp",
+                "typeMultiple": "Tüübid"
+            },
+            "more_one": "veel {{ count }}",
+            "more_other": "veel {{ count }}",
+            "sections": {
+                "actions": "Tegevused",
+                "information": "Teave",
+                "links": "Lingid"
+            }
+        },
+        "links": {
+            "help": {
+                "compact": "Abiteave"
+            },
+            "registration": {
+                "compact": "Registreerimine"
+            },
+            "website": {
+                "compact": "Veebisait"
+            }
+        },
+        "registry": {
+            "nearby": {
+                "actions": {
+                    "find": {
+                        "compact": "Otsi raamatukogusid minu läheduses"
+                    },
+                    "useLocation": {
+                        "compact": "Kasuta minu asukohta"
+                    }
+                },
+                "emptyState": {
+                    "description": "Registris pole ühtegi kataloogi, mis leiduks sinu piirkonnas.",
+                    "title": "Sinu lähedusest ei leidunud ühtegi raamatukogu"
+                },
+                "estimated": {
+                    "message": "Need raamatukogud asuvad sinu eeldatava asukoha lähedal. Luba Thoriumil kasutada sinu asukohta, et saada täpsemaid tulemusi.",
+                    "title": "Hinnanguline asukoht"
+                },
+                "title": "Raamatukogud minu läheduses"
+            },
+            "recommended": {
+                "title": "Soovitatud"
+            },
+            "search": {
+                "placeholder": "Otsi katalooge"
+            }
+        },
         "tips": {
             "add": {
                 "message": "Lisa mis tahes veebisait kataloogina, et hõlpsalt sirvida ja alla laadida e-raamatuid, heliraamatuid, koomikseid ja mangat.",
@@ -142,6 +205,13 @@
             }
         },
         "title": "Kataloogid",
+        "types": {
+            "academic": "Akadeemiline raamatukogu",
+            "open": "Ava kataloog",
+            "public": "Avalik raamatukogu",
+            "school": "Kooliraamatukogu",
+            "specialized": "Erialaraamatukogu"
+        },
         "user": {
             "bookshelf": {
                 "compact": "Raamaturiiul"
@@ -290,6 +360,9 @@
             "batch": "Importimised",
             "downloads": "Allalaadimised"
         }
+    },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Otsimaks raamatukogusid sinu läheduses edastab Thorium sinu umbkaudse asukoha Thoriumi kataloogide registrisse."
     },
     "intents": {
         "openBook": {
