@@ -27,7 +27,12 @@
         "colors": {
             "blue": "Azul",
             "gray": "Gris",
-            "green": "Verde"
+            "green": "Verde",
+            "orange": "Naranja",
+            "pink": "Rosa",
+            "purple": "Morado",
+            "red": "Rojo",
+            "yellow": "Amarillo"
         }
     },
     "reader": {
