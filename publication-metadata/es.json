@@ -17,6 +17,11 @@
             "zip": "Archivo ZIP"
         },
         "kind": {
+            "article": "Artículo",
+            "articleCount_many": "{{ count }} artículos",
+            "articleCount_one": "{{ count }} artículo",
+            "articleCount_other": "{{ count }} artículos",
+            "articleMultiple": "Artículos",
             "audiobook": "Audio‐libro",
             "audiobookCount_many": "{{ count }} audio‐libros",
             "audiobookCount_one": "{{ count }} audio‐libro",
@@ -36,7 +41,22 @@
             "documentCount_many": "{{ count }} documentos",
             "documentCount_one": "{{ count }} documento",
             "documentCount_other": "{{ count }} documentos",
-            "documentMultiple": "Documentos"
+            "documentMultiple": "Documentos",
+            "journal": "Revista académica",
+            "journalCount_many": "{{ count }} revistas académicas",
+            "journalCount_one": "{{ count }} revista académica",
+            "journalCount_other": "{{ count }} revistas académicas",
+            "journalMultiple": "Revistas académicas",
+            "magazine": "Revista",
+            "magazineCount_many": "{{ count }} revistas",
+            "magazineCount_one": "{{ count }} revista",
+            "magazineCount_other": "{{ count }} revistas",
+            "magazineMultiple": "Revistas",
+            "newspaper": "Periódico",
+            "newspaperCount_many": "{{ count }} periódicos",
+            "newspaperCount_one": "{ count }} periódico",
+            "newspaperCount_other": "{{ count }} periódicos",
+            "newspaperMultiple": "Periódicos"
         },
         "metadata": {
             "accessibility": {
