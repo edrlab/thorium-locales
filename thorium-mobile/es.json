@@ -86,6 +86,12 @@
                 "compact": "Añadir",
                 "descriptive": "Añadir catálogo"
             },
+            "addManually": {
+                "compact": "Añadir manualmente"
+            },
+            "added": {
+                "compact": "Añadido"
+            },
             "browse": {
                 "compact": "Explorar",
                 "descriptive": "Explorar catálogo"
@@ -135,6 +141,64 @@
             "description": "Añade catálogos para explorar y descargar publicaciones.",
             "title": "Aún no hay catálogos"
         },
+        "info": {
+            "fields": {
+                "city": "Ciudad",
+                "country": "País",
+                "format": "Formato",
+                "formatMultiple": "Formatos",
+                "language": "Idioma",
+                "languageMultiple": "Idiomas",
+                "type": "Tipo",
+                "typeMultiple": "Tipos"
+            },
+            "more_many": "+{{ count }} más",
+            "more_one": "+{{ count }} más",
+            "more_other": "+{{ count }} más",
+            "sections": {
+                "actions": "Acciones",
+                "information": "Información",
+                "links": "Enlaces"
+            }
+        },
+        "links": {
+            "help": {
+                "compact": "Ayuda"
+            },
+            "registration": {
+                "compact": "Alta"
+            },
+            "website": {
+                "compact": "Sitio web"
+            }
+        },
+        "registry": {
+            "nearby": {
+                "actions": {
+                    "find": {
+                        "compact": "Buscar bibliotecas cercanas"
+                    },
+                    "useLocation": {
+                        "compact": "Usar mi ubicación"
+                    }
+                },
+                "emptyState": {
+                    "description": "Todavía no hay ningún catálogo en el registro que cubra tu zona.",
+                    "title": "No se han encontrado bibliotecas cercanas"
+                },
+                "estimated": {
+                    "message": "Estas bibliotecas están cerca de tu ubicación aproximada. Permite que Thorium use tu ubicación para obtener resultados más precisos.",
+                    "title": "Ubicación aproximada"
+                },
+                "title": "Bibliotecas cercanas"
+            },
+            "recommended": {
+                "title": "Recomendados"
+            },
+            "search": {
+                "placeholder": "Buscar en los catálogos"
+            }
+        },
         "tips": {
             "add": {
                 "message": "Añade cualquier sitio web como catálogo para explorar y descargar fácilmente ebooks, cómics y manga.",
@@ -142,6 +206,13 @@
             }
         },
         "title": "Catálogos",
+        "types": {
+            "academic": "Biblioteca universitaria",
+            "open": "Catálogo abierto",
+            "public": "Biblioteca pública",
+            "school": "Biblioteca escolar",
+            "specialized": "Biblioteca especializada"
+        },
         "user": {
             "bookshelf": {
                 "compact": "Estantería"
@@ -294,6 +365,9 @@
             "batch": "Importaciones",
             "downloads": "Descargas"
         }
+    },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Thorium envía tu ubicación aproximada al registro de catálogos de Thorium para encontrar bibliotecas cercanas."
     },
     "intents": {
         "openBook": {
