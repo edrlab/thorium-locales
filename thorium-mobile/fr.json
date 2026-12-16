@@ -86,6 +86,12 @@
                 "compact": "Ajouter",
                 "descriptive": "Ajouter un catalogue"
             },
+            "addManually": {
+                "compact": "Ajouter manuellement"
+            },
+            "added": {
+                "compact": "Ajouté"
+            },
             "browse": {
                 "compact": "Naviguer",
                 "descriptive": "Naviguer dans le catalogue"
@@ -135,6 +141,64 @@
             "description": "Ajoutez des catalogues pour parcourir et télécharger des publications.",
             "title": "Aucun catalogue"
         },
+        "info": {
+            "fields": {
+                "city": "Ville",
+                "country": "Pays",
+                "format": "Format",
+                "formatMultiple": "Formats",
+                "language": "Langue",
+                "languageMultiple": "Langues",
+                "type": "Type",
+                "typeMultiple": "Types"
+            },
+            "more_many": "+{{ count }} d'autres",
+            "more_one": "+{{ count }} autre",
+            "more_other": "+{{ count }} autres",
+            "sections": {
+                "actions": "Actions",
+                "information": "Informations",
+                "links": "Liens"
+            }
+        },
+        "links": {
+            "help": {
+                "compact": "Aide"
+            },
+            "registration": {
+                "compact": "Inscription"
+            },
+            "website": {
+                "compact": "Site web"
+            }
+        },
+        "registry": {
+            "nearby": {
+                "actions": {
+                    "find": {
+                        "compact": "Trouver des bibliothèques près de chez moi"
+                    },
+                    "useLocation": {
+                        "compact": "Utiliser ma position"
+                    }
+                },
+                "emptyState": {
+                    "description": "Aucun catalogue du registre ne couvre encore votre région.",
+                    "title": "Aucune bibliothèque trouvée près de chez vous"
+                },
+                "estimated": {
+                    "message": "Ces bibliothèques sont proches de votre position estimée. Autorisez Thorium à utiliser votre position pour des résultats plus pertinents.",
+                    "title": "Position estimée"
+                },
+                "title": "Bibliothèques près de chez moi"
+            },
+            "recommended": {
+                "title": "Recommandées"
+            },
+            "search": {
+                "placeholder": "Rechercher dans les catalogues"
+            }
+        },
         "tips": {
             "add": {
                 "message": "Ajoutez n'importe quel site web comme catalogue pour parcourir et télécharger facilement des livres numériques, livres audio, des bandes dessinées et des mangas.",
@@ -142,6 +206,13 @@
             }
         },
         "title": "Catalogues",
+        "types": {
+            "academic": "Bibliothèque universitaire",
+            "open": "Ouvrir le catalogue",
+            "public": "Bibliothèque publique",
+            "school": "Bibliothèque scolaire",
+            "specialized": "Bibliothèque spécialisée"
+        },
         "user": {
             "bookshelf": {
                 "compact": "Bibliothèque"
@@ -294,6 +365,9 @@
             "batch": "Importations",
             "downloads": "Téléchargements"
         }
+    },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Thorium envoie votre position approximative au registre de catalogues Thorium pour trouver des bibliothèques près de chez vous."
     },
     "intents": {
         "openBook": {
