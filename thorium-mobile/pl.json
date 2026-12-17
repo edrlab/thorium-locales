@@ -85,6 +85,12 @@
                 "compact": "Dodaj",
                 "descriptive": "Dodaj katalog"
             },
+            "addManually": {
+                "compact": "Dodaj manualnie"
+            },
+            "added": {
+                "compact": "Dodano"
+            },
             "browse": {
                 "compact": "Przeglądaj",
                 "descriptive": "Przeglądaj katalog"
@@ -134,6 +140,65 @@
             "description": "Dodaj katalogi, aby przeglądać i pobierać publikacje.",
             "title": "Brak katalogów"
         },
+        "info": {
+            "fields": {
+                "city": "Miasto",
+                "country": "Państwo",
+                "format": "Format",
+                "formatMultiple": "Formaty",
+                "language": "Język",
+                "languageMultiple": "Języki",
+                "type": "Typ",
+                "typeMultiple": "Typy"
+            },
+            "more_few": "+{{ count }} więcej",
+            "more_many": "+{{ count }} więcej",
+            "more_one": "+{{ count }} więcej",
+            "more_other": "+{{ count }} more",
+            "sections": {
+                "actions": "Akcje",
+                "information": "Informacja",
+                "links": "Linki"
+            }
+        },
+        "links": {
+            "help": {
+                "compact": "Pomoc"
+            },
+            "registration": {
+                "compact": "Rejestracja"
+            },
+            "website": {
+                "compact": "Strona internetowa"
+            }
+        },
+        "registry": {
+            "nearby": {
+                "actions": {
+                    "find": {
+                        "compact": "Znajdź biblioteki w mojej okolicy"
+                    },
+                    "useLocation": {
+                        "compact": "Użyj mojej lokalizacji"
+                    }
+                },
+                "emptyState": {
+                    "description": "Nie znaleziono żadnych katalogów w Twojej okolicy.",
+                    "title": "Nie znaleziono bibliotek w Twojej okolicy"
+                },
+                "estimated": {
+                    "message": "Te biblioteki znajdują się w pobliżu Twojej przybliżonej lokalizacji. Zezwól aplikacji Thorium na dostęp do Twojej lokalizacji, aby uzyskać trafniejsze wyniki.",
+                    "title": "Przybliżona lokalizacja"
+                },
+                "title": "Biblioteki w mojej okolicy"
+            },
+            "recommended": {
+                "title": "Rekomendowane"
+            },
+            "search": {
+                "placeholder": "Przeszukiwaj katalogi"
+            }
+        },
         "tips": {
             "add": {
                 "message": "Dodaj dowolną stronę internetową jako katalog, aby łatwo przeglądać i pobierać e-booki, komiksy i mangi.",
@@ -141,6 +206,13 @@
             }
         },
         "title": "Katalogi",
+        "types": {
+            "academic": "Biblioteka akademicka",
+            "open": "Otwarty katalog",
+            "public": "Biblioteka publiczna",
+            "school": "Biblioteka szkolna",
+            "specialized": "Biblioteka specjalistyczna"
+        },
         "user": {
             "bookshelf": {
                 "compact": "Półka"
@@ -293,6 +365,9 @@
             "batch": "Importy",
             "downloads": "Pobieranie"
         }
+    },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Thorium wysyła Twoją przybliżoną lokalizację do rejestru katalogów Thorium, aby znaleźć biblioteki w Twojej okolicy."
     },
     "intents": {
         "openBook": {

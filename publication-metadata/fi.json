@@ -17,6 +17,10 @@
             "zip": "ZIP-arkisto"
         },
         "kind": {
+            "article": "Artikkeli",
+            "articleCount_one": "{{ count }} artikkeli",
+            "articleCount_other": "{{ count }} artikkelia",
+            "articleMultiple": "Artikkelit",
             "audiobook": "Äänikirja",
             "audiobookCount_one": "{{ count }} äänikirja",
             "audiobookCount_other": "{{ count }} äänikirjaa",
@@ -32,7 +36,19 @@
             "document": "Tiedosto",
             "documentCount_one": "{{ count }} tiedosto",
             "documentCount_other": "{{ count }} tiedostoa",
-            "documentMultiple": "Tiedostot"
+            "documentMultiple": "Tiedostot",
+            "journal": "Tieteellinen aikakauslehti",
+            "journalCount_one": "{{ count }} tieteellinen aikakauslehti",
+            "journalCount_other": "{{ count }} tieteellistä aikakauslehteä",
+            "journalMultiple": "Tieteelliset aikakauslehdet",
+            "magazine": "Aikakauslehti",
+            "magazineCount_one": "{{ count }} aikakauslehti",
+            "magazineCount_other": "{{ count }} aikakauslehteä",
+            "magazineMultiple": "Aikakauslehdet",
+            "newspaper": "Sanomalehti",
+            "newspaperCount_one": "{{ count }} sanomalehti",
+            "newspaperCount_other": "{{ count }} sanomalehteä",
+            "newspaperMultiple": "Sanomalehdet"
         },
         "metadata": {
             "accessibility": {

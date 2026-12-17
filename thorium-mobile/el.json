@@ -1,1 +1,60 @@
-{}
+{
+    "about": {
+        "acknowledgments": {
+            "actions": {
+                "openWebsite": {
+                    "compact": "Δικτυακός τόπος"
+                }
+            },
+            "title": "Λογισμικό τρίτων"
+        },
+        "copyright": "Πνευματικά δικαιώματα {{ year }} European Digital Reading Lab.\nΜε επιφύλαξη παντός δικαιώματος.",
+        "title": "Σχετικά",
+        "version": "Έκδοση {{ version }} ({{ build }})"
+    },
+    "bookshelf": {
+        "actions": {
+            "filter": {
+                "compact": "Φίλτρο"
+            },
+            "sort": {
+                "compact": "Ταξινόμηση κατά"
+            }
+        },
+        "emptyState": {
+            "description": {
+                "bookshelf": "Η βιβλιοθήκη σου είναι άδεια προς το παρόν.\nΕισήγαγε αρχεία EPUB, PDF, ηχητικά βιβλία, LCPL ή CBZ ή πρόσθεσε έναν κατάλογο.",
+                "filter": "Καμία δημοσίευση στη βιβλιοθήκη σου δεν ταιριάζει με αυτό το φίλτρο."
+            },
+            "title": "Δεν βρέθηκαν δημοσιεύσεις"
+        },
+        "filter": {
+            "all": "Όλα",
+            "currentlyListening": "Ακούγεται τώρα",
+            "currentlyReading": "Διαβάζεται τώρα",
+            "finished": "Ολοκληρώθηκε",
+            "notStartedYet": "Δεν άρχισε ακόμη",
+            "recentlyAdded": "Προστέθηκε πρόσφατα",
+            "samples": "Δείγματα",
+            "type": "Τύπος"
+        },
+        "sidebar": {
+            "section": {
+                "explore": "Περιήγηση"
+            }
+        },
+        "sort": {
+            "author": "Συγγραφέα",
+            "finished": "Ημερομηνία ολοκλήρωσης",
+            "lastAdded": "Πρόσφατα προστιθέμενα",
+            "lastRead": "Πρόσφατα αναγνωσμένα",
+            "title": "Τίτλο"
+        }
+    },
+    "settings": {
+        "theme": {
+            "dark": "Σκούρο",
+            "light": "Ανοιχτό"
+        }
+    }
+}
