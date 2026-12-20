@@ -86,6 +86,12 @@
                 "compact": "Lägg till",
                 "descriptive": "Lägg till katalog"
             },
+            "addManually": {
+                "compact": "Lägg till manuellt"
+            },
+            "added": {
+                "compact": "Tillagd"
+            },
             "browse": {
                 "compact": "Bläddra",
                 "descriptive": "Bläddra i katalog"
@@ -135,6 +141,63 @@
             "description": "Lägg till en katalog för att kunna bläddra och ladda ner böcker.",
             "title": "Inga kataloger"
         },
+        "info": {
+            "fields": {
+                "city": "Stad",
+                "country": "Land",
+                "format": "Format",
+                "formatMultiple": "Format",
+                "language": "Språk",
+                "languageMultiple": "Språk",
+                "type": "Typ",
+                "typeMultiple": "Typer"
+            },
+            "more_one": "+{{ count }} till",
+            "more_other": "+{{ count }} till",
+            "sections": {
+                "actions": "Åtgärder",
+                "information": "Information",
+                "links": "Länkar"
+            }
+        },
+        "links": {
+            "help": {
+                "compact": "Hjälp"
+            },
+            "registration": {
+                "compact": "Registrering"
+            },
+            "website": {
+                "compact": "Webbplats"
+            }
+        },
+        "registry": {
+            "nearby": {
+                "actions": {
+                    "find": {
+                        "compact": "Hitta bibliotek i närheten"
+                    },
+                    "useLocation": {
+                        "compact": "Använd min position"
+                    }
+                },
+                "emptyState": {
+                    "description": "Inga kataloger i registret täcker ditt område ännu.",
+                    "title": "Inga bibliotek hittades i närheten"
+                },
+                "estimated": {
+                    "message": "Dessa bibliotek ligger nära din uppskattade position. Tillåt Thorium att använda din position för mer relevanta resultat.",
+                    "title": "Uppskattad position"
+                },
+                "title": "Bibliotek i närheten"
+            },
+            "recommended": {
+                "title": "Rekommenderade"
+            },
+            "search": {
+                "placeholder": "Sök i kataloger"
+            }
+        },
         "tips": {
             "add": {
                 "message": "Lägg till valfri webbplats som en katalog för att enkelt bläddra bland och ladda ner e-böcker, ljudböcker, serier och manga.",
@@ -142,6 +205,13 @@
             }
         },
         "title": "Kataloger",
+        "types": {
+            "academic": "Akademiskt bibliotek",
+            "open": "Öppen katalog",
+            "public": "Folkbibliotek",
+            "school": "Skolbibliotek",
+            "specialized": "Specialbibliotek"
+        },
         "user": {
             "bookshelf": {
                 "compact": "Bokhylla"
@@ -290,6 +360,9 @@
             "batch": "Importer",
             "downloads": "Nedladdningar"
         }
+    },
+    "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Thorium skickar din ungefärliga position till Thoriums katalogregister för att hitta bibliotek i närheten."
     },
     "intents": {
         "openBook": {
