@@ -168,7 +168,7 @@
                 "compact": "Registrering"
             },
             "website": {
-                "compact": "Webbplats"
+                "compact": "Webbsida"
             }
         },
         "registry": {
@@ -178,11 +178,11 @@
                         "compact": "Hitta bibliotek i närheten"
                     },
                     "useLocation": {
-                        "compact": "Använd min position"
+                        "compact": "Använd min plats"
                     }
                 },
                 "emptyState": {
-                    "description": "Inga kataloger i registret täcker ditt område ännu.",
+                    "description": "Det finns ännu inga kataloger i registret som omfattar ditt område.",
                     "title": "Inga bibliotek hittades i närheten"
                 },
                 "estimated": {
@@ -206,7 +206,7 @@
         },
         "title": "Kataloger",
         "types": {
-            "academic": "Akademiskt bibliotek",
+            "academic": "Universitets- och högskolebibliotek",
             "open": "Öppen katalog",
             "public": "Folkbibliotek",
             "school": "Skolbibliotek",
