@@ -85,6 +85,12 @@
                 "compact": "Pridėti",
                 "descriptive": "Pridėti katalogą"
             },
+            "addManually": {
+                "compact": "Pridėti rankiniu būdu"
+            },
+            "added": {
+                "compact": "Pridėta"
+            },
             "browse": {
                 "compact": "Naršyti",
                 "descriptive": "Naršyti kataloge"
@@ -133,6 +139,18 @@
         "emptyState": {
             "description": "Pridėkite katalogus, kad galėtumėte naršyti ir atsisiųsti leidinius.",
             "title": "Katalogų kol kas nėra"
+        },
+        "info": {
+            "fields": {
+                "city": "Miestas",
+                "country": "Šalis",
+                "format": "Formatas",
+                "formatMultiple": "Formatai",
+                "language": "Kalba",
+                "languageMultiple": "Kalbos",
+                "type": "Tipas",
+                "typeMultiple": "Tipai"
+            }
         },
         "tips": {
             "add": {
