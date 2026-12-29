@@ -232,6 +232,7 @@
             "close": "Close",
             "collapse": "Collapse",
             "collapseAll": "Collapse all",
+            "copy": "Copy",
             "delete": "Delete",
             "expand": "Expand",
             "expandAll": "Expand all",
@@ -259,6 +260,11 @@
                 }
             },
             "title": "Sign in to {{ host }}"
+        },
+        "clipboard": {
+            "events": {
+                "copied": "Copied to clipboard"
+            }
         },
         "confirmation": {
             "title": "Are you sure?"
