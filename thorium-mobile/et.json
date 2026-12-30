@@ -161,8 +161,17 @@
             }
         },
         "links": {
+            "contact": {
+                "compact": "Kontakt"
+            },
+            "email": {
+                "compact": "E-post"
+            },
             "help": {
                 "compact": "Abiteave"
+            },
+            "phone": {
+                "compact": "Telefon"
             },
             "registration": {
                 "compact": "Registreerimine"
@@ -224,6 +233,7 @@
             "close": "Sulge",
             "collapse": "Ahenda vaadet",
             "collapseAll": "Ahenda kõik",
+            "copy": "Kopeeri",
             "delete": "Kustuta",
             "expand": "Laienda vaadet",
             "expandAll": "Laienda kõik",
@@ -251,6 +261,11 @@
                 }
             },
             "title": "Logi sisse {{ host }} teenusesse"
+        },
+        "clipboard": {
+            "events": {
+                "copied": "Kopeeritud lõikelauale"
+            }
         },
         "confirmation": {
             "title": "Kas oled kindel?"
