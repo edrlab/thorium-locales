@@ -17,6 +17,10 @@
             "zip": "ZIP-arkiv"
         },
         "kind": {
+            "article": "Artikel",
+            "articleCount_one": "{{ count }} artikel",
+            "articleCount_other": "{{ count }} artiklar",
+            "articleMultiple": "Artiklar",
             "audiobook": "Ljudbok",
             "audiobookCount_one": "{{ count }} ljudbok",
             "audiobookCount_other": "{{ count }} ljudböcker",
@@ -32,7 +36,19 @@
             "document": "Dokument",
             "documentCount_one": "{{ count }} dokument",
             "documentCount_other": "{{ count }} dokument",
-            "documentMultiple": "Dokument"
+            "documentMultiple": "Dokument",
+            "journal": "Tidskrift",
+            "journalCount_one": "{{ count }} tidskrift",
+            "journalCount_other": "{{ count }} tidskrifter",
+            "journalMultiple": "Tidskrifter",
+            "magazine": "Magasin",
+            "magazineCount_one": "{{ count }} magasin",
+            "magazineCount_other": "{{ count }} magasin",
+            "magazineMultiple": "Magasin",
+            "newspaper": "Tidning",
+            "newspaperCount_one": "{{ count }} tidning",
+            "newspaperCount_other": "{{ count }} tidningar",
+            "newspaperMultiple": "Tidningar"
         },
         "metadata": {
             "accessibility": {

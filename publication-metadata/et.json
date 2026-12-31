@@ -17,6 +17,10 @@
             "zip": "ZIP-arhiiv"
         },
         "kind": {
+            "article": "Artikkel",
+            "articleCount_one": "{{ count }} artikkel",
+            "articleCount_other": "{{ count }} artiklit",
+            "articleMultiple": "Artiklid",
             "audiobook": "Heliraamat",
             "audiobookCount_one": "{{ count }} heliraamat",
             "audiobookCount_other": "{{ count }} heliraamatut",
@@ -32,7 +36,19 @@
             "document": "Dokument",
             "documentCount_one": "{{ count }} dokument",
             "documentCount_other": "{{ count }} dokumenti",
-            "documentMultiple": "Dokumendid"
+            "documentMultiple": "Dokumendid",
+            "journal": "Teadusajakiri",
+            "journalCount_one": "{{ count }} teadusajakiri",
+            "journalCount_other": "{{ count }} teadusajakirja",
+            "journalMultiple": "Teadusajakirjad",
+            "magazine": "Ajakiri",
+            "magazineCount_one": "{{ count }} ajakiri",
+            "magazineCount_other": "{{ count }} ajakirja",
+            "magazineMultiple": "Ajakirjad",
+            "newspaper": "Ajaleht",
+            "newspaperCount_one": "{{ count }} ajaleht",
+            "newspaperCount_other": "{{ count }} ajalehte",
+            "newspaperMultiple": "Ajalehed"
         },
         "metadata": {
             "accessibility": {
